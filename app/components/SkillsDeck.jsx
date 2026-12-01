@@ -358,8 +358,8 @@ export default function SkillsDeck() {
                     </div>
                   </div>
 
-                  {/* Back Face (Tools List on Hover Flip) */}
-                  <div className={`skills-deck-face skills-deck-back is-${card.variant}`}>
+                  {/* Back Face (Tools List on Hover/Tap Flip — Always Green) */}
+                  <div className="skills-deck-face skills-deck-back is-green">
                     <div className="skills-back-header">
                       <span className="skills-back-label">{card.category}</span>
                       <span className="skills-back-count">{card.meta}</span>

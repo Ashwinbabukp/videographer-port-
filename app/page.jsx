@@ -1,4 +1,5 @@
 import Hero from './components/Hero';
+import HelloPreloader from './components/HelloPreloader';
 import UserCursor from './components/UserCursor';
 import ScrollRevealController from './components/ScrollRevealController';
 import AISearchSection from './components/AISearchSection';
@@ -146,6 +147,9 @@ export default function Home() {
 
   return (
     <main>
+      {/* iPhone-style Multilingual Hello Preloader */}
+      <HelloPreloader />
+
       {/* Whole-page Scroll Reveal & Progress Bar */}
       <ScrollRevealController />
 
